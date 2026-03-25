@@ -1,0 +1,24 @@
+{
+  "name": "pdf.js-test-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mathijs-04/PDF.js-Test-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mathijs-04/PDF.js-Test-Project/issues"
+  },
+  "homepage": "https://github.com/Mathijs-04/PDF.js-Test-Project#readme",
+  "dependencies": {
+    "pdfjs-dist": "^5.5.207"
+  }
+}
